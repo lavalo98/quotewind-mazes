@@ -5,3 +5,5 @@ New, corrected and withdrawn mazes for the Quotewind app. The app reads `mazes.j
 - `packs`: packs added since the app was released
 - `mazes`: new mazes, and corrected ones that take the place of a maze with the same id
 - `withdrawn`: ids of mazes that are no longer shown
+
+`test.json` is only read by test builds.
