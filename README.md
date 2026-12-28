@@ -1,4 +1,8 @@
-# Quotewind mazes
+# Quotewind website and mazes
+
+The website is at https://lavalo98.github.io/quotewind-mazes/. `daily.js` holds its daily mazes and is written by the app's own tool, so do not edit it by hand.
+
+## Mazes for the app
 
 New, corrected and withdrawn mazes for the Quotewind app. The app reads `mazes.json` when it has a connection.
 

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quotewind: Word Maze Puzzle</title>
+<meta name="description" content="Every grid hides a famous quote. Draw one line through every letter until it reads itself out. A calm word puzzle for Android. Play today’s maze here.">
+<meta property="og:title" content="Quotewind: Word Maze Puzzle">
+<meta property="og:description" content="Every grid hides a famous quote. Draw one line through every letter to find it.">
+<meta property="og:image" content="https://lavalo98.github.io/quotewind-mazes/img/share.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/serif-bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="hero">
+<div class="wrap top"><a class="name serif" href="./"><img src="img/icon.png" width="44" height="44" alt="">Quotewind</a><a href="about/">About</a></div>
+<div class="wrap play">
+<div class="words">
+<h1>Every grid hides a famous quote</h1>
+<p class="lead">Find where it starts, then draw one line through every letter until it reads itself out. There’s a new one every day.</p>
+</div>
+<div class="game" role="group" aria-label="Today’s maze">
+<p class="when" id="when"></p>
+<p class="clue serif" id="clue"></p>
+<div class="blanks" id="blanks" role="img"></div>
+<div class="reads" aria-live="polite" id="reads"><noscript>Turn on JavaScript to play the maze.</noscript></div>
+<div class="board" id="board"></div>
+<div class="tools">
+<button type="button" id="hint">Show the start</button>
+<button type="button" id="clear">Clear</button>
+<button type="button" id="next" class="go" hidden></button>
+<p id="over" hidden>That’s the whole week solved. The app has 190 more.</p>
+</div>
+</div>
+<div class="week">
+<h2 id="weekname">Today and the past week</h2>
+<div class="days" id="days"></div>
+<p class="more"><strong>Want more?</strong> The app has 190 other mazes, and every past daily with the unlock. It’s coming soon to Google Play for Android.</p>
+</div>
+</div>
+</header>
+<main>
+<section><div class="wrap">
+<h2>190 more mazes in the app, in six packs</h2>
+<ul class="shots">
+<li><img src="img/s4.webp" width="640" height="1070" loading="lazy" alt="The home screen, with today's maze and a daily streak"><h3>The same maze for everybody</h3><p>The daily here is the daily in the app. There you also get a streak. Miss a day in a week and your streak survives.</p></li>
+<li><img src="img/s6.webp" width="640" height="1070" loading="lazy" alt="The list of hints open over a half-finished maze"><h3>Hints that never run out</h3><p>Ask for a clue, the first letter, a check of your line, or the next word.</p></li>
+<li><img src="img/s8.webp" width="640" height="1070" loading="lazy" alt="A collection of quotes the player has found"><h3>Every quote is yours to keep</h3><p>See who said it and where, with a link to the source.</p></li>
+</ul>
+</div></section>
+<section><div class="wrap split">
+<h2>Made to be calm</h2>
+<div>
+<p>There are no ads, coins, lives or countdowns. Quotewind won't tell you that you've gone wrong unless you ask.</p>
+<p>The quotes come from Shakespeare, the Bible, classic novels, old proverbs and famous wits. The mazes run from gentle to fiendish, and each has only one answer.</p>
+<p>It works without a connection and needs no account. You can play by dragging or tapping, in light or dark, with extra-large letters and stronger contrast if you want them.</p>
+</div>
+</div></section>
+<section><div class="wrap split">
+<h2>What it costs</h2>
+<div>
+<div class="cost"><h3>Nothing to start</h3><p>All 40 starter mazes, the daily maze and the last seven days, and the first three mazes in each of the other five packs.</p></div>
+<div class="cost"><h3>$4.99 once for everything</h3><p>Every maze in every pack, every past daily, and any pack added later. It is not a subscription. The price can differ by country.</p></div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p class="serif">Quotewind</p>
+<nav aria-label="More"><a href="about/">About</a><a href="privacy/">Privacy policy</a><a href="https://github.com/lavalo98/quotewind-mazes/issues">Ask a question</a></nav>
+</div></footer>
+<script src="daily.js"></script>
+<script src="play.js"></script>
+</body>
+</html>
